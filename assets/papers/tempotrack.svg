@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 240">
+  <rect width="360" height="240" fill="#edf5f2"/>
+  <text x="24" y="49" font-family="Helvetica,Arial,sans-serif" font-weight="700" font-size="32" fill="#193f3d">TempoTrack</text>
+  <path stroke="#789c97" stroke-width="7" stroke-dasharray="2 14" d="M24 73H338"/>
+  <g fill="#d9e8e5"><rect x="24" y="88" width="312" height="34" rx="6"/><rect x="24" y="131" width="312" height="34" rx="6"/><rect x="24" y="174" width="312" height="34" rx="6"/></g>
+  <rect x="24" y="88" width="172" height="34" rx="6" fill="#28837a"/>
+  <rect x="137" y="131" width="199" height="34" rx="6" fill="#5576ad"/>
+  <path fill="white" d="M40 96v18l15-9zM153 139v18l15-9z"/>
+  <rect x="75" y="174" width="179" height="34" rx="6" fill="#c47b40"/>
+  <path stroke="white" stroke-width="4" stroke-linecap="round" d="M90 189v4m8-8v12m8-15v18m8-13v8m8-6v4m8-7v10m8-15v20m8-16v12m8-8v4m8-9v14m8-17v20m8-14v8m8-6v4m8-7v10m8-14v18m8-14v10m8-8v6m8-10v14m8-10v6"/>
+  <path fill="#153837" d="M178 66h16l-7 11v143h-2V77z"/>
+</svg>

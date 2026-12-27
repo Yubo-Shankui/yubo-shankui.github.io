@@ -697,7 +697,7 @@ a {
   display: block;
   width: 100%;
   height: auto;
-  border-radius: 5px;
+  object-fit: contain;
 }
 @media (max-width: 560px) {
   .about-hero { grid-template-columns: minmax(0, 1fr) 104px; column-gap: 20px; }

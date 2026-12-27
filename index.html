@@ -13,6 +13,14 @@
   <link rel="stylesheet" href="main.css?v=f0fe2ab61a"><link rel="stylesheet" href="styles.css?v=9c961ccc08">
   <script defer src="site-config.js"></script>
   <script defer src="app.js?v=481a4ef7b3"></script>
+<style>
+.news-list{list-style:none;margin:0;padding:0}
+.news-list li{display:grid;grid-template-columns:5.4em 1fr;gap:.5em;line-height:1.5;margin-bottom:.7em}
+.news-list time{font-weight:700;font-family:"PT Sans Narrow",sans-serif}
+.news-list a{border-bottom:1px dotted #aaa}
+.news-list a:hover{color:#9c3029}
+@media(max-width:540px){.news-list li{grid-template-columns:1fr;gap:.08em}}
+</style>
 </head>
 <body id="top" class="page">
 <header class="navigation-wrapper"><div class="site-name"><a href="index.html">Yubo Huang</a></div>
@@ -22,6 +30,11 @@
       <p>I am a master’s student at the <strong>University of Science and Technology of China (USTC)</strong>, advised by Prof. <a href="https://staff.ustc.edu.cn/~cheneh/" target="_blank" rel="noopener noreferrer">Enhong Chen</a> at the State Key Laboratory of Cognitive Intelligence.</p>
       <p>My current research interests are <strong>visual coding</strong> and <strong>agentic video generation</strong>. I’m especially interested in how diffusion models and language models can work together to create videos and how they might even learn from each other and co-evolve. Previously, I focused on streaming video generation and audio-driven avatar generation.</p>
       <p>I graduate in <strong>summer 2027</strong> and am seeking <strong>job opportunities</strong>.</p>
+<h2 id="news">News</h2>
+<ul class="news-list">
+  <li><time datetime="2026-12">Dec 2026</time><span><a href="https://openreview.net/forum?id=Khg0qee5LV">OmniPersona</a>, <a href="https://openreview.net/forum?id=WDqqlQFZkT">TempoTrack</a>, and <a href="https://openreview.net/forum?id=wxCVY9gx2F">LiveAnimate</a> were accepted at <strong>ICLR 2027</strong>.</span></li>
+  <li><time datetime="2026-10">Oct 2026</time><span>We posted <a href="https://arxiv.org/abs/2610.20556">Speculative Sampling in Interactive Video Generation</a> on arXiv.</span></li>
+</ul>
 <h2 id="projects">Selected Projects</h2><div class="projects-grid">
         <a class="project" href="https://liveavatar.github.io/" target="_blank" rel="noopener noreferrer"><div class="project-image liveavatar-cover"><img src="assets/liveavatar-project.png" alt="LiveAvatar real-time interactive conversation demo with two AI agents" width="1710" height="1176" loading="lazy"></div><div class="project-body"><p class="project-category">REAL-TIME STREAMING AVATARS</p><h3>LiveAvatar</h3><p><strong>Give “Her” a body.</strong></p><span class="project-link">Explore LiveAvatar</span></div></a>
         <a class="project" href="https://yubo-shankui.github.io/commit_one/" target="_blank" rel="noopener noreferrer"><div class="project-image"><img src="assets/commit-one.jpg" alt="Recorded interactive video generation demo from SpeculativeSampling" width="1600" height="900" loading="lazy"></div><div class="project-body"><p class="project-category">INTERACTIVE VIDEO GENERATION</p><h3><span style="font:inherit;color:inherit">Speculative Sampling</span></h3><p>Make <strong>bidirectional</strong> video models <strong>interactive</strong>.</p><span class="project-link">Explore project</span></div></a>

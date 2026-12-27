@@ -26,3 +26,8 @@
   beacon.setAttribute('data-cf-beacon', JSON.stringify({ token: config.token }));
   document.body.appendChild(beacon);
 })();
+
+// Preserve links to the original single-page publication section.
+if (location.hash === '#publications' && document.querySelector('a#publications')) {
+  location.replace('publications.html');
+}
